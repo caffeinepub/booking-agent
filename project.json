@@ -1,0 +1,28 @@
+{
+  "overview": "Booking Agent is a complete 18-page marketing website for a B2B SaaS platform serving live entertainment professionals — venue operators, talent buyers, promoters, and booking agents. Features a cinematic dark-themed design with electric purple branding, full navigation with feature module dropdown, pricing tiers, enterprise page, blog, contact forms, and all 10 feature module pages.",
+  "features": [
+    "Cinematic full-bleed hero with concert venue imagery",
+    "18-page complete marketing site",
+    "Features dropdown nav with 10 module pages",
+    "Get Started modal with demo request form",
+    "Pricing tiers with FAQ accordion",
+    "Enterprise page with contact form",
+    "Blog with static posts",
+    "10 feature module pages with reusable template",
+    "Integrations directory with status badges",
+    "Changelog feed",
+    "Fully responsive mobile-first design",
+    "Dark charcoal and electric purple brand system"
+  ],
+  "category": "marketing",
+  "tags": [
+    "marketing-site",
+    "b2b-saas",
+    "live-entertainment",
+    "multi-page",
+    "dark-theme",
+    "react",
+    "typescript"
+  ],
+  "last_updated": "2026-04-08T13:28:21.936Z"
+}
